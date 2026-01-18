@@ -1,0 +1,61 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.2fr;
+    gap: 15px;
+    padding: 0 10px;
+}
+
+
+.card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.flash-sale-header {
+    background-color: #e61601;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    border-radius: 4px 4px 0 0;
+}
+
+.price-box {
+    border: 1px solid #ededed;
+    padding: 15px;
+    border-top: none;
+}
+
+.current-price {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.btn-add-cart {
+    width: 100%;
+    background-color: #f68b1e;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin-top: 15px;
+}
+
+.btn-add-cart:hover {
+    background-color: #e07b16;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="tv.css">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <nav class="bg-white shadow-sm p-4 mb-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-orange-500">JUMIA</h1>
+            <div class="flex-1 mx-8">
+                <input type="text" placeholder="Search products..." class="w-full border p-2 rounded">
+            </div>
+            <div class="flex space-x-6">
+                <span><i class="fa-regular fa-user"></i> Account</span>
+                <span><i class="fa-solid fa-cart-shopping"></i> Cart</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-4 p-2">
+
+        <div class="md:col-span-1 bg-white p-4 rounded shadow-sm">
+            <img src="https://via.placeholder.com/300x300?text=Syinix+Kettle" alt="Kettle" class="w-full mb-4">
+            <div class="flex space-x-2 overflow-x-auto">
+                <img src="https://via.placeholder.com/60" class="border border-orange-500 p-1">
+                <img src="https://via.placeholder.com/60" class="border p-1">
+                <img src="https://via.placeholder.com/60" class="border p-1">
+            </div>
+        </div>
+
+        <div class="md:col-span-2 bg-white p-4 rounded shadow-sm">
+            <span class="bg-blue-900 text-white text-xs px-2 py-1 rounded">Official Store</span>
+            <h2 class="text-xl mt-2">Share this product Official StoreHisense 20 Litres Microwave (H20MOWS14) - White With 1 Year Warranty</h2>
+            <p class="text-sm text-blue-500 mb-4">Brand: Hisense | Similar products from Hisense</p>
+
+            <div class="bg-red-600 text-white p-2 flex justify-between items-center rounded-t">
+                <span class="font-bold"><i class="fa-solid fa-bolt"></i> Flash Sales</span>
+                <span class="text-sm">Time Left: 00h : 00m : 00s</span>
+            </div>
+            <div class="border p-4">
+                <div class="text-2xl font-bold">₦79,200</div>
+                <div class="text-gray-400 line-through text-sm">₦102,960<span
+                        class="bg-orange-100 text-orange-600 px-1 ml-2">-12%</span></div>
+                <div class="w-full bg-gray-200 h-2 rounded-full mt-1">
+
+                </div>
+            </div>
+
+            <button
+                class="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded mt-4 shadow-lg transition">
+                ADD TO CART
+            </button>
+        </div>
+
+        <div class="md:col-span-1 space-y-4">
+            <div class="bg-white p-4 rounded shadow-sm">
+                <h3 class="font-bold border-bottom pb-2 mb-2 border-b uppercase text-xs">Delivery & Returns</h3>
+                <div class="text-xs mb-4">
+                    <p class="font-bold text-orange-600 italic">JUMIA EXPRESS</p>
+                    <p>Free delivery on thousands of items.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-truck-pickup mt-1"></i>
+                        <div>
+                            <p class="text-sm font-bold">Pickup Station</p>
+                            <p class="text-xs text-gray-500">Ready for pickup between 13 Jan and 15 Jan</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-truck mt-1"></i>
+                        <div>
+                            <p class="text-sm font-bold">Door Delivery</p>
+                            <p class="text-xs text-gray-500">Delivery fees ₦ 1,710</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>
